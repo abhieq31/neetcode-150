@@ -1,0 +1,1057 @@
+{
+  "source": "NeetCode public practice bundle main.1ec51a279578a254.js",
+  "source_url": "https://neetcode.io/practice",
+  "extracted": "2026-12-16",
+  "problems": [
+    {
+      "title": "Contains Duplicate",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Easy",
+      "slug": "duplicate-integer",
+      "leetcode_slug": "contains-duplicate"
+    },
+    {
+      "title": "Valid Anagram",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Easy",
+      "slug": "is-anagram",
+      "leetcode_slug": "valid-anagram"
+    },
+    {
+      "title": "Two Sum",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Easy",
+      "slug": "two-integer-sum",
+      "leetcode_slug": "two-sum"
+    },
+    {
+      "title": "Group Anagrams",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Medium",
+      "slug": "anagram-groups",
+      "leetcode_slug": "group-anagrams"
+    },
+    {
+      "title": "Top K Frequent Elements",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Medium",
+      "slug": "top-k-elements-in-list",
+      "leetcode_slug": "top-k-frequent-elements"
+    },
+    {
+      "title": "Encode and Decode Strings",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Medium",
+      "slug": "string-encode-and-decode",
+      "leetcode_slug": "encode-and-decode-strings"
+    },
+    {
+      "title": "Product of Array Except Self",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Medium",
+      "slug": "products-of-array-discluding-self",
+      "leetcode_slug": "product-of-array-except-self"
+    },
+    {
+      "title": "Valid Sudoku",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Medium",
+      "slug": "valid-sudoku",
+      "leetcode_slug": "valid-sudoku"
+    },
+    {
+      "title": "Longest Consecutive Sequence",
+      "pattern": "Arrays & Hashing",
+      "difficulty": "Medium",
+      "slug": "longest-consecutive-sequence",
+      "leetcode_slug": "longest-consecutive-sequence"
+    },
+    {
+      "title": "Valid Palindrome",
+      "pattern": "Two Pointers",
+      "difficulty": "Easy",
+      "slug": "is-palindrome",
+      "leetcode_slug": "valid-palindrome"
+    },
+    {
+      "title": "Two Sum II Input Array Is Sorted",
+      "pattern": "Two Pointers",
+      "difficulty": "Medium",
+      "slug": "two-integer-sum-ii",
+      "leetcode_slug": "two-sum-ii-input-array-is-sorted"
+    },
+    {
+      "title": "3Sum",
+      "pattern": "Two Pointers",
+      "difficulty": "Medium",
+      "slug": "three-integer-sum",
+      "leetcode_slug": "3sum"
+    },
+    {
+      "title": "Container With Most Water",
+      "pattern": "Two Pointers",
+      "difficulty": "Medium",
+      "slug": "max-water-container",
+      "leetcode_slug": "container-with-most-water"
+    },
+    {
+      "title": "Trapping Rain Water",
+      "pattern": "Two Pointers",
+      "difficulty": "Hard",
+      "slug": "trapping-rain-water",
+      "leetcode_slug": "trapping-rain-water"
+    },
+    {
+      "title": "Best Time to Buy and Sell Stock",
+      "pattern": "Sliding Window",
+      "difficulty": "Easy",
+      "slug": "buy-and-sell-crypto",
+      "leetcode_slug": "best-time-to-buy-and-sell-stock"
+    },
+    {
+      "title": "Longest Substring Without Repeating Characters",
+      "pattern": "Sliding Window",
+      "difficulty": "Medium",
+      "slug": "longest-substring-without-duplicates",
+      "leetcode_slug": "longest-substring-without-repeating-characters"
+    },
+    {
+      "title": "Longest Repeating Character Replacement",
+      "pattern": "Sliding Window",
+      "difficulty": "Medium",
+      "slug": "longest-repeating-substring-with-replacement",
+      "leetcode_slug": "longest-repeating-character-replacement"
+    },
+    {
+      "title": "Permutation in String",
+      "pattern": "Sliding Window",
+      "difficulty": "Medium",
+      "slug": "permutation-string",
+      "leetcode_slug": "permutation-in-string"
+    },
+    {
+      "title": "Minimum Window Substring",
+      "pattern": "Sliding Window",
+      "difficulty": "Hard",
+      "slug": "minimum-window-with-characters",
+      "leetcode_slug": "minimum-window-substring"
+    },
+    {
+      "title": "Sliding Window Maximum",
+      "pattern": "Sliding Window",
+      "difficulty": "Hard",
+      "slug": "sliding-window-maximum",
+      "leetcode_slug": "sliding-window-maximum"
+    },
+    {
+      "title": "Valid Parentheses",
+      "pattern": "Stack",
+      "difficulty": "Easy",
+      "slug": "validate-parentheses",
+      "leetcode_slug": "valid-parentheses"
+    },
+    {
+      "title": "Min Stack",
+      "pattern": "Stack",
+      "difficulty": "Medium",
+      "slug": "minimum-stack",
+      "leetcode_slug": "min-stack"
+    },
+    {
+      "title": "Evaluate Reverse Polish Notation",
+      "pattern": "Stack",
+      "difficulty": "Medium",
+      "slug": "evaluate-reverse-polish-notation",
+      "leetcode_slug": "evaluate-reverse-polish-notation"
+    },
+    {
+      "title": "Daily Temperatures",
+      "pattern": "Stack",
+      "difficulty": "Medium",
+      "slug": "daily-temperatures",
+      "leetcode_slug": "daily-temperatures"
+    },
+    {
+      "title": "Car Fleet",
+      "pattern": "Stack",
+      "difficulty": "Medium",
+      "slug": "car-fleet",
+      "leetcode_slug": "car-fleet"
+    },
+    {
+      "title": "Largest Rectangle in Histogram",
+      "pattern": "Stack",
+      "difficulty": "Hard",
+      "slug": "largest-rectangle-in-histogram",
+      "leetcode_slug": "largest-rectangle-in-histogram"
+    },
+    {
+      "title": "Binary Search",
+      "pattern": "Binary Search",
+      "difficulty": "Easy",
+      "slug": "binary-search",
+      "leetcode_slug": "binary-search"
+    },
+    {
+      "title": "Search a 2D Matrix",
+      "pattern": "Binary Search",
+      "difficulty": "Medium",
+      "slug": "search-2d-matrix",
+      "leetcode_slug": "search-a-2d-matrix"
+    },
+    {
+      "title": "Koko Eating Bananas",
+      "pattern": "Binary Search",
+      "difficulty": "Medium",
+      "slug": "eating-bananas",
+      "leetcode_slug": "koko-eating-bananas"
+    },
+    {
+      "title": "Find Minimum in Rotated Sorted Array",
+      "pattern": "Binary Search",
+      "difficulty": "Medium",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "leetcode_slug": "find-minimum-in-rotated-sorted-array"
+    },
+    {
+      "title": "Search in Rotated Sorted Array",
+      "pattern": "Binary Search",
+      "difficulty": "Medium",
+      "slug": "find-target-in-rotated-sorted-array",
+      "leetcode_slug": "search-in-rotated-sorted-array"
+    },
+    {
+      "title": "Time Based Key Value Store",
+      "pattern": "Binary Search",
+      "difficulty": "Medium",
+      "slug": "time-based-key-value-store",
+      "leetcode_slug": "time-based-key-value-store"
+    },
+    {
+      "title": "Median of Two Sorted Arrays",
+      "pattern": "Binary Search",
+      "difficulty": "Hard",
+      "slug": "median-of-two-sorted-arrays",
+      "leetcode_slug": "median-of-two-sorted-arrays"
+    },
+    {
+      "title": "Reverse Linked List",
+      "pattern": "Linked List",
+      "difficulty": "Easy",
+      "slug": "reverse-a-linked-list",
+      "leetcode_slug": "reverse-linked-list"
+    },
+    {
+      "title": "Merge Two Sorted Lists",
+      "pattern": "Linked List",
+      "difficulty": "Easy",
+      "slug": "merge-two-sorted-linked-lists",
+      "leetcode_slug": "merge-two-sorted-lists"
+    },
+    {
+      "title": "Linked List Cycle",
+      "pattern": "Linked List",
+      "difficulty": "Easy",
+      "slug": "linked-list-cycle-detection",
+      "leetcode_slug": "linked-list-cycle"
+    },
+    {
+      "title": "Reorder List",
+      "pattern": "Linked List",
+      "difficulty": "Medium",
+      "slug": "reorder-linked-list",
+      "leetcode_slug": "reorder-list"
+    },
+    {
+      "title": "Remove Nth Node From End of List",
+      "pattern": "Linked List",
+      "difficulty": "Medium",
+      "slug": "remove-node-from-end-of-linked-list",
+      "leetcode_slug": "remove-nth-node-from-end-of-list"
+    },
+    {
+      "title": "Copy List With Random Pointer",
+      "pattern": "Linked List",
+      "difficulty": "Medium",
+      "slug": "copy-linked-list-with-random-pointer",
+      "leetcode_slug": "copy-list-with-random-pointer"
+    },
+    {
+      "title": "Add Two Numbers",
+      "pattern": "Linked List",
+      "difficulty": "Medium",
+      "slug": "add-two-numbers",
+      "leetcode_slug": "add-two-numbers"
+    },
+    {
+      "title": "Find the Duplicate Number",
+      "pattern": "Linked List",
+      "difficulty": "Medium",
+      "slug": "find-duplicate-integer",
+      "leetcode_slug": "find-the-duplicate-number"
+    },
+    {
+      "title": "LRU Cache",
+      "pattern": "Linked List",
+      "difficulty": "Medium",
+      "slug": "lru-cache",
+      "leetcode_slug": "lru-cache"
+    },
+    {
+      "title": "Merge K Sorted Lists",
+      "pattern": "Linked List",
+      "difficulty": "Hard",
+      "slug": "merge-k-sorted-linked-lists",
+      "leetcode_slug": "merge-k-sorted-lists"
+    },
+    {
+      "title": "Reverse Nodes in K Group",
+      "pattern": "Linked List",
+      "difficulty": "Hard",
+      "slug": "reverse-nodes-in-k-group",
+      "leetcode_slug": "reverse-nodes-in-k-group"
+    },
+    {
+      "title": "Invert Binary Tree",
+      "pattern": "Trees",
+      "difficulty": "Easy",
+      "slug": "invert-a-binary-tree",
+      "leetcode_slug": "invert-binary-tree"
+    },
+    {
+      "title": "Maximum Depth of Binary Tree",
+      "pattern": "Trees",
+      "difficulty": "Easy",
+      "slug": "depth-of-binary-tree",
+      "leetcode_slug": "maximum-depth-of-binary-tree"
+    },
+    {
+      "title": "Diameter of Binary Tree",
+      "pattern": "Trees",
+      "difficulty": "Easy",
+      "slug": "binary-tree-diameter",
+      "leetcode_slug": "diameter-of-binary-tree"
+    },
+    {
+      "title": "Balanced Binary Tree",
+      "pattern": "Trees",
+      "difficulty": "Easy",
+      "slug": "balanced-binary-tree",
+      "leetcode_slug": "balanced-binary-tree"
+    },
+    {
+      "title": "Same Tree",
+      "pattern": "Trees",
+      "difficulty": "Easy",
+      "slug": "same-binary-tree",
+      "leetcode_slug": "same-tree"
+    },
+    {
+      "title": "Subtree of Another Tree",
+      "pattern": "Trees",
+      "difficulty": "Easy",
+      "slug": "subtree-of-a-binary-tree",
+      "leetcode_slug": "subtree-of-another-tree"
+    },
+    {
+      "title": "Lowest Common Ancestor of a Binary Search Tree",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "lowest-common-ancestor-in-binary-search-tree",
+      "leetcode_slug": "lowest-common-ancestor-of-a-binary-search-tree"
+    },
+    {
+      "title": "Binary Tree Level Order Traversal",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "level-order-traversal-of-binary-tree",
+      "leetcode_slug": "binary-tree-level-order-traversal"
+    },
+    {
+      "title": "Binary Tree Right Side View",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "binary-tree-right-side-view",
+      "leetcode_slug": "binary-tree-right-side-view"
+    },
+    {
+      "title": "Count Good Nodes in Binary Tree",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "count-good-nodes-in-binary-tree",
+      "leetcode_slug": "count-good-nodes-in-binary-tree"
+    },
+    {
+      "title": "Validate Binary Search Tree",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "valid-binary-search-tree",
+      "leetcode_slug": "validate-binary-search-tree"
+    },
+    {
+      "title": "Kth Smallest Element in a BST",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "kth-smallest-integer-in-bst",
+      "leetcode_slug": "kth-smallest-element-in-a-bst"
+    },
+    {
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "pattern": "Trees",
+      "difficulty": "Medium",
+      "slug": "binary-tree-from-preorder-and-inorder-traversal",
+      "leetcode_slug": "construct-binary-tree-from-preorder-and-inorder-traversal"
+    },
+    {
+      "title": "Binary Tree Maximum Path Sum",
+      "pattern": "Trees",
+      "difficulty": "Hard",
+      "slug": "binary-tree-maximum-path-sum",
+      "leetcode_slug": "binary-tree-maximum-path-sum"
+    },
+    {
+      "title": "Serialize and Deserialize Binary Tree",
+      "pattern": "Trees",
+      "difficulty": "Hard",
+      "slug": "serialize-and-deserialize-binary-tree",
+      "leetcode_slug": "serialize-and-deserialize-binary-tree"
+    },
+    {
+      "title": "Kth Largest Element in a Stream",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Easy",
+      "slug": "kth-largest-integer-in-a-stream",
+      "leetcode_slug": "kth-largest-element-in-a-stream"
+    },
+    {
+      "title": "Last Stone Weight",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Easy",
+      "slug": "last-stone-weight",
+      "leetcode_slug": "last-stone-weight"
+    },
+    {
+      "title": "K Closest Points to Origin",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Medium",
+      "slug": "k-closest-points-to-origin",
+      "leetcode_slug": "k-closest-points-to-origin"
+    },
+    {
+      "title": "Kth Largest Element in an Array",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Medium",
+      "slug": "kth-largest-element-in-an-array",
+      "leetcode_slug": "kth-largest-element-in-an-array"
+    },
+    {
+      "title": "Task Scheduler",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Medium",
+      "slug": "task-scheduling",
+      "leetcode_slug": "task-scheduler"
+    },
+    {
+      "title": "Design Twitter",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Medium",
+      "slug": "design-twitter-feed",
+      "leetcode_slug": "design-twitter"
+    },
+    {
+      "title": "Find Median From Data Stream",
+      "pattern": "Heap / Priority Queue",
+      "difficulty": "Hard",
+      "slug": "find-median-in-a-data-stream",
+      "leetcode_slug": "find-median-from-data-stream"
+    },
+    {
+      "title": "Subsets",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "subsets",
+      "leetcode_slug": "subsets"
+    },
+    {
+      "title": "Combination Sum",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "combination-target-sum",
+      "leetcode_slug": "combination-sum"
+    },
+    {
+      "title": "Combination Sum II",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "combination-target-sum-ii",
+      "leetcode_slug": "combination-sum-ii"
+    },
+    {
+      "title": "Permutations",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "permutations",
+      "leetcode_slug": "permutations"
+    },
+    {
+      "title": "Subsets II",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "subsets-ii",
+      "leetcode_slug": "subsets-ii"
+    },
+    {
+      "title": "Generate Parentheses",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "generate-parentheses",
+      "leetcode_slug": "generate-parentheses"
+    },
+    {
+      "title": "Word Search",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "search-for-word",
+      "leetcode_slug": "word-search"
+    },
+    {
+      "title": "Palindrome Partitioning",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "palindrome-partitioning",
+      "leetcode_slug": "palindrome-partitioning"
+    },
+    {
+      "title": "Letter Combinations of a Phone Number",
+      "pattern": "Backtracking",
+      "difficulty": "Medium",
+      "slug": "combinations-of-a-phone-number",
+      "leetcode_slug": "letter-combinations-of-a-phone-number"
+    },
+    {
+      "title": "N Queens",
+      "pattern": "Backtracking",
+      "difficulty": "Hard",
+      "slug": "n-queens",
+      "leetcode_slug": "n-queens"
+    },
+    {
+      "title": "Implement Trie Prefix Tree",
+      "pattern": "Tries",
+      "difficulty": "Medium",
+      "slug": "implement-prefix-tree",
+      "leetcode_slug": "implement-trie-prefix-tree"
+    },
+    {
+      "title": "Design Add and Search Words Data Structure",
+      "pattern": "Tries",
+      "difficulty": "Medium",
+      "slug": "design-word-search-data-structure",
+      "leetcode_slug": "design-add-and-search-words-data-structure"
+    },
+    {
+      "title": "Word Search II",
+      "pattern": "Tries",
+      "difficulty": "Hard",
+      "slug": "search-for-word-ii",
+      "leetcode_slug": "word-search-ii"
+    },
+    {
+      "title": "Number of Islands",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "count-number-of-islands",
+      "leetcode_slug": "number-of-islands"
+    },
+    {
+      "title": "Max Area of Island",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "max-area-of-island",
+      "leetcode_slug": "max-area-of-island"
+    },
+    {
+      "title": "Clone Graph",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "clone-graph",
+      "leetcode_slug": "clone-graph"
+    },
+    {
+      "title": "Walls and Gates",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "islands-and-treasure",
+      "leetcode_slug": "walls-and-gates"
+    },
+    {
+      "title": "Rotting Oranges",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "rotting-fruit",
+      "leetcode_slug": "rotting-oranges"
+    },
+    {
+      "title": "Pacific Atlantic Water Flow",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "pacific-atlantic-water-flow",
+      "leetcode_slug": "pacific-atlantic-water-flow"
+    },
+    {
+      "title": "Surrounded Regions",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "surrounded-regions",
+      "leetcode_slug": "surrounded-regions"
+    },
+    {
+      "title": "Course Schedule",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "course-schedule",
+      "leetcode_slug": "course-schedule"
+    },
+    {
+      "title": "Course Schedule II",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "course-schedule-ii",
+      "leetcode_slug": "course-schedule-ii"
+    },
+    {
+      "title": "Graph Valid Tree",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "valid-tree",
+      "leetcode_slug": "graph-valid-tree"
+    },
+    {
+      "title": "Number of Connected Components in an Undirected Graph",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "count-connected-components",
+      "leetcode_slug": "number-of-connected-components-in-an-undirected-graph"
+    },
+    {
+      "title": "Redundant Connection",
+      "pattern": "Graphs",
+      "difficulty": "Medium",
+      "slug": "redundant-connection",
+      "leetcode_slug": "redundant-connection"
+    },
+    {
+      "title": "Word Ladder",
+      "pattern": "Graphs",
+      "difficulty": "Hard",
+      "slug": "word-ladder",
+      "leetcode_slug": "word-ladder"
+    },
+    {
+      "title": "Network Delay Time",
+      "pattern": "Advanced Graphs",
+      "difficulty": "Medium",
+      "slug": "network-delay-time",
+      "leetcode_slug": "network-delay-time"
+    },
+    {
+      "title": "Reconstruct Itinerary",
+      "pattern": "Advanced Graphs",
+      "difficulty": "Hard",
+      "slug": "reconstruct-flight-path",
+      "leetcode_slug": "reconstruct-itinerary"
+    },
+    {
+      "title": "Min Cost to Connect All Points",
+      "pattern": "Advanced Graphs",
+      "difficulty": "Medium",
+      "slug": "min-cost-to-connect-points",
+      "leetcode_slug": "min-cost-to-connect-all-points"
+    },
+    {
+      "title": "Swim in Rising Water",
+      "pattern": "Advanced Graphs",
+      "difficulty": "Hard",
+      "slug": "swim-in-rising-water",
+      "leetcode_slug": "swim-in-rising-water"
+    },
+    {
+      "title": "Alien Dictionary",
+      "pattern": "Advanced Graphs",
+      "difficulty": "Hard",
+      "slug": "foreign-dictionary",
+      "leetcode_slug": "alien-dictionary"
+    },
+    {
+      "title": "Cheapest Flights Within K Stops",
+      "pattern": "Advanced Graphs",
+      "difficulty": "Medium",
+      "slug": "cheapest-flight-path",
+      "leetcode_slug": "cheapest-flights-within-k-stops"
+    },
+    {
+      "title": "Climbing Stairs",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Easy",
+      "slug": "climbing-stairs",
+      "leetcode_slug": "climbing-stairs"
+    },
+    {
+      "title": "Min Cost Climbing Stairs",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Easy",
+      "slug": "min-cost-climbing-stairs",
+      "leetcode_slug": "min-cost-climbing-stairs"
+    },
+    {
+      "title": "House Robber",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "house-robber",
+      "leetcode_slug": "house-robber"
+    },
+    {
+      "title": "House Robber II",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "house-robber-ii",
+      "leetcode_slug": "house-robber-ii"
+    },
+    {
+      "title": "Longest Palindromic Substring",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "longest-palindromic-substring",
+      "leetcode_slug": "longest-palindromic-substring"
+    },
+    {
+      "title": "Palindromic Substrings",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "palindromic-substrings",
+      "leetcode_slug": "palindromic-substrings"
+    },
+    {
+      "title": "Decode Ways",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "decode-ways",
+      "leetcode_slug": "decode-ways"
+    },
+    {
+      "title": "Coin Change",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "coin-change",
+      "leetcode_slug": "coin-change"
+    },
+    {
+      "title": "Maximum Product Subarray",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "maximum-product-subarray",
+      "leetcode_slug": "maximum-product-subarray"
+    },
+    {
+      "title": "Word Break",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "word-break",
+      "leetcode_slug": "word-break"
+    },
+    {
+      "title": "Longest Increasing Subsequence",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "longest-increasing-subsequence",
+      "leetcode_slug": "longest-increasing-subsequence"
+    },
+    {
+      "title": "Partition Equal Subset Sum",
+      "pattern": "1-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "partition-equal-subset-sum",
+      "leetcode_slug": "partition-equal-subset-sum"
+    },
+    {
+      "title": "Unique Paths",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "count-paths",
+      "leetcode_slug": "unique-paths"
+    },
+    {
+      "title": "Longest Common Subsequence",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "longest-common-subsequence",
+      "leetcode_slug": "longest-common-subsequence"
+    },
+    {
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "buy-and-sell-crypto-with-cooldown",
+      "leetcode_slug": "best-time-to-buy-and-sell-stock-with-cooldown"
+    },
+    {
+      "title": "Coin Change II",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "coin-change-ii",
+      "leetcode_slug": "coin-change-ii"
+    },
+    {
+      "title": "Target Sum",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "target-sum",
+      "leetcode_slug": "target-sum"
+    },
+    {
+      "title": "Interleaving String",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "interleaving-string",
+      "leetcode_slug": "interleaving-string"
+    },
+    {
+      "title": "Longest Increasing Path in a Matrix",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Hard",
+      "slug": "longest-increasing-path-in-matrix",
+      "leetcode_slug": "longest-increasing-path-in-a-matrix"
+    },
+    {
+      "title": "Distinct Subsequences",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Hard",
+      "slug": "count-subsequences",
+      "leetcode_slug": "distinct-subsequences"
+    },
+    {
+      "title": "Edit Distance",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Medium",
+      "slug": "edit-distance",
+      "leetcode_slug": "edit-distance"
+    },
+    {
+      "title": "Burst Balloons",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Hard",
+      "slug": "burst-balloons",
+      "leetcode_slug": "burst-balloons"
+    },
+    {
+      "title": "Regular Expression Matching",
+      "pattern": "2-D Dynamic Programming",
+      "difficulty": "Hard",
+      "slug": "regular-expression-matching",
+      "leetcode_slug": "regular-expression-matching"
+    },
+    {
+      "title": "Maximum Subarray",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "maximum-subarray",
+      "leetcode_slug": "maximum-subarray"
+    },
+    {
+      "title": "Jump Game",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "jump-game",
+      "leetcode_slug": "jump-game"
+    },
+    {
+      "title": "Jump Game II",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "jump-game-ii",
+      "leetcode_slug": "jump-game-ii"
+    },
+    {
+      "title": "Gas Station",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "gas-station",
+      "leetcode_slug": "gas-station"
+    },
+    {
+      "title": "Hand of Straights",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "hand-of-straights",
+      "leetcode_slug": "hand-of-straights"
+    },
+    {
+      "title": "Merge Triplets to Form Target Triplet",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "merge-triplets-to-form-target",
+      "leetcode_slug": "merge-triplets-to-form-target-triplet"
+    },
+    {
+      "title": "Partition Labels",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "partition-labels",
+      "leetcode_slug": "partition-labels"
+    },
+    {
+      "title": "Valid Parenthesis String",
+      "pattern": "Greedy",
+      "difficulty": "Medium",
+      "slug": "valid-parenthesis-string",
+      "leetcode_slug": "valid-parenthesis-string"
+    },
+    {
+      "title": "Insert Interval",
+      "pattern": "Intervals",
+      "difficulty": "Medium",
+      "slug": "insert-new-interval",
+      "leetcode_slug": "insert-interval"
+    },
+    {
+      "title": "Merge Intervals",
+      "pattern": "Intervals",
+      "difficulty": "Medium",
+      "slug": "merge-intervals",
+      "leetcode_slug": "merge-intervals"
+    },
+    {
+      "title": "Non Overlapping Intervals",
+      "pattern": "Intervals",
+      "difficulty": "Medium",
+      "slug": "non-overlapping-intervals",
+      "leetcode_slug": "non-overlapping-intervals"
+    },
+    {
+      "title": "Meeting Rooms",
+      "pattern": "Intervals",
+      "difficulty": "Easy",
+      "slug": "meeting-schedule",
+      "leetcode_slug": "meeting-rooms"
+    },
+    {
+      "title": "Meeting Rooms II",
+      "pattern": "Intervals",
+      "difficulty": "Medium",
+      "slug": "meeting-schedule-ii",
+      "leetcode_slug": "meeting-rooms-ii"
+    },
+    {
+      "title": "Minimum Interval to Include Each Query",
+      "pattern": "Intervals",
+      "difficulty": "Hard",
+      "slug": "minimum-interval-including-query",
+      "leetcode_slug": "minimum-interval-to-include-each-query"
+    },
+    {
+      "title": "Rotate Image",
+      "pattern": "Math & Geometry",
+      "difficulty": "Medium",
+      "slug": "rotate-matrix",
+      "leetcode_slug": "rotate-image"
+    },
+    {
+      "title": "Spiral Matrix",
+      "pattern": "Math & Geometry",
+      "difficulty": "Medium",
+      "slug": "spiral-matrix",
+      "leetcode_slug": "spiral-matrix"
+    },
+    {
+      "title": "Set Matrix Zeroes",
+      "pattern": "Math & Geometry",
+      "difficulty": "Medium",
+      "slug": "set-zeroes-in-matrix",
+      "leetcode_slug": "set-matrix-zeroes"
+    },
+    {
+      "title": "Happy Number",
+      "pattern": "Math & Geometry",
+      "difficulty": "Easy",
+      "slug": "non-cyclical-number",
+      "leetcode_slug": "happy-number"
+    },
+    {
+      "title": "Plus One",
+      "pattern": "Math & Geometry",
+      "difficulty": "Easy",
+      "slug": "plus-one",
+      "leetcode_slug": "plus-one"
+    },
+    {
+      "title": "Pow(x, n)",
+      "pattern": "Math & Geometry",
+      "difficulty": "Medium",
+      "slug": "pow-x-n",
+      "leetcode_slug": "powx-n"
+    },
+    {
+      "title": "Multiply Strings",
+      "pattern": "Math & Geometry",
+      "difficulty": "Medium",
+      "slug": "multiply-strings",
+      "leetcode_slug": "multiply-strings"
+    },
+    {
+      "title": "Detect Squares",
+      "pattern": "Math & Geometry",
+      "difficulty": "Medium",
+      "slug": "count-squares",
+      "leetcode_slug": "detect-squares"
+    },
+    {
+      "title": "Single Number",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Easy",
+      "slug": "single-number",
+      "leetcode_slug": "single-number"
+    },
+    {
+      "title": "Number of 1 Bits",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Easy",
+      "slug": "number-of-one-bits",
+      "leetcode_slug": "number-of-1-bits"
+    },
+    {
+      "title": "Counting Bits",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Easy",
+      "slug": "counting-bits",
+      "leetcode_slug": "counting-bits"
+    },
+    {
+      "title": "Reverse Bits",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Easy",
+      "slug": "reverse-bits",
+      "leetcode_slug": "reverse-bits"
+    },
+    {
+      "title": "Missing Number",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Easy",
+      "slug": "missing-number",
+      "leetcode_slug": "missing-number"
+    },
+    {
+      "title": "Sum of Two Integers",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Medium",
+      "slug": "sum-of-two-integers",
+      "leetcode_slug": "sum-of-two-integers"
+    },
+    {
+      "title": "Reverse Integer",
+      "pattern": "Bit Manipulation",
+      "difficulty": "Medium",
+      "slug": "reverse-integer",
+      "leetcode_slug": "reverse-integer"
+    }
+  ]
+}
